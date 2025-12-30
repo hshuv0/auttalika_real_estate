@@ -1,0 +1,157 @@
+:root {
+    --chinese-black: #141414;      /* Main */
+    --jet: #2E2E2E;                /* Secondary */
+    --dark-jungle-green: #1A2421;  /* Secondary */
+    --coffee: #6F4E37;             /* Support */
+    --highlight: #E6C27A;          /* NEW Highlight */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background-color: var(--chinese-black);
+    color: #eaeaea;
+}
+
+/* ===== Header ===== */
+header {
+    background-color: var(--dark-jungle-green);
+    padding: 22px;
+    text-align: center;
+}
+
+header h1 {
+    color: var(--highlight);
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: #cfcfcf;
+    margin: 0 14px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: var(--highlight);
+}
+
+/* ===== Sections ===== */
+.section {
+    background-color: var(--jet);
+    width: 82%;
+    margin: 35px auto;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.section h2 {
+    color: var(--highlight);
+    margin-bottom: 15px;
+}
+
+/* ===== Forms ===== */
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form label {
+    margin-top: 12px;
+    color: #bbbbbb;
+}
+
+.form input {
+    margin-top: 6px;
+    padding: 10px;
+    background-color: #1b1b1b;
+    border: 1px solid var(--coffee);
+    color: #ffffff;
+    border-radius: 6px;
+}
+
+.form input:focus {
+    outline: none;
+    border-color: var(--highlight);
+}
+
+/* ===== Primary Button ===== */
+.form button {
+    margin-top: 25px;
+    padding: 12px;
+    background-color: var(--highlight);
+    border: none;
+    color: #141414;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.form button:hover {
+    background-color: var(--coffee);
+    color: #ffffff;
+}
+
+/* ===== Table ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    background-color: var(--dark-jungle-green);
+    color: var(--highlight);
+}
+
+tr:nth-child(even) {
+    background-color: #242424;
+}
+
+.profile-img {
+    border-radius: 50%;
+    border: 2px solid var(--highlight);
+}
+
+/* ===== Action Buttons ===== */
+button {
+    padding: 7px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.view {
+    background-color: var(--highlight);
+    color: #141414;
+}
+
+.edit {
+    background-color: var(--coffee);
+    color: #ffffff;
+}
+
+.delete {
+    background-color: #8B1E1E;
+    color: #ffffff;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: var(--dark-jungle-green);
+    text-align: center;
+    padding: 18px;
+    margin-top: 50px;
+    color: #aaaaaa;
+}
